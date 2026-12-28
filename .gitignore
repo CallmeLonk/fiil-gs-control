@@ -1,0 +1,13 @@
+# Made by build.ps1
+/build/
+/dist/
+
+# The key that signs the app. Losing it or leaking it cannot be undone.
+/signing/
+*.jks
+*.keystore
+
+# Local only: memory backups of one pair of earbuds, other people's apps
+/backup/
+*.apk
+*.idsig
